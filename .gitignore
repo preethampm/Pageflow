@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+
+# Electron build outputs
+dist/
+out/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+.temp/
+.vscode/
+
+# Electron forge / builder artifacts
+*.asar
+*.exe
+*.dmg
+*.app
+*.snap
+*.rpm
+*.deb
+
+# Generated lockfiles (optional to ignore)
+package-lock.json
+
+# Optional: ignore PDFs loaded during dev
+*.pdf.highlights.json

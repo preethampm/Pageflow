@@ -1,0 +1,23 @@
+{
+  "name": "pageflow",
+  "version": "1.0.0",
+  "description": "PageFlow is a lightweight desktop PDF reader focused on speed, simplicity, and clean UI.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "keywords": [
+    "PDF",
+    "reader"
+  ],
+  "author": "Preetham PM",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^39.2.5"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.449"
+  }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PageFlow</title>
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            font-family: system-ui, Segoe UI, Roboto, Arial;
+        }
+
+        #toolbar {
+            height: 44px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px;
+            background: #f3f3f3;
+        }
+
+        #viewer {
+            position: relative;
+            height: calc(100% - 44px);
+            overflow: auto;
+            background: #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 12px;
+        }
+
+        canvas {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            background: white;
+        }
+
+        #overlay {
+            position: absolute;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="toolbar">
+        <button id="openBtn">Open PDF</button>
+        <span id="fileName"></span>
+    </div>
+
+    <div id="viewer">
+        <canvas id="pdfCanvas"></canvas>
+        <canvas id="overlay"></canvas>
+    </div>
+
+    <script type="module" src="./renderer.js"></script>
+</body>
+
+</html>
